@@ -1,0 +1,25 @@
+body{
+font-family: Arial;
+background:#e6f0ff;
+}
+
+input, select, textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+border:1px solid gray;
+border-radius:4px;
+}
+
+input[type="submit"], input[type="reset"]{
+width:48%;
+margin-top:10px;
+background:#007BFF;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+input[type="reset"]{
+background:red;
+}
